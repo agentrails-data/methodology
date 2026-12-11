@@ -43,7 +43,7 @@ Last updated: 2026-12-11
 - Onchain data shows wallets, not agents.
 
 ## Disclosures
-No sponsors.
+No sponsors. No token or equity positions in anything we cover.
 
 ## Layout
 - `README.md` this file
