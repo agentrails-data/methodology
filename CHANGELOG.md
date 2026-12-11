@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-11 | Post: Black Friday agent numbers by base. vs Friday before: Sardine sessions +19%, Stripe Link spend +95%. vs last year: Akamai 65M vs ~4M requests (not directly comparable). Share: Accertify well under 1% of purchases, Triple Whale 5,708 of 35.1M orders. Shopify, Forter, Adobe and Salesforce figures left out (see pull note). Duplicate post deleted. |
+| 2026-12-11 | Post: Black Friday vs Friday before, EIP-3009 USDC on Base and Polygon. Under $1 flat (Base -3%, Polygon +2%). Base $1 and up 314,817 vs 29,773, of which one wallet (0x64e8...2c13) sent 306,744 in 39 minutes; without it +16%. Dune 9290275. First attempt had alt text as the body, deleted and reposted. |
 | 2026-12-11 | Post: Polygon EIP-3009 USDC by size, 7 full days (Dec 4-10). Under $1: 678,399 transfers, top 50 payers 99.64%. Dune 9287652, cross-checked from raw logs in Dune 9287673. Token Terminal 1.6M quoted for context only, not divided. |
 | 2026-12-11 | First own-data post: 50 wallets sent 99.8% of Polygon sub-$1 EIP-3009 USDC transfers (30d). Queries in queries/dune, Dune 9286528. Dune curated agentic_payments table needs Enterprise, so we build from raw logs. |
 | 2026-12-11 | Post: Token Terminal's 3.9M weekly agentic payments vs x402scan. TT counts x402 + MPP on many chains; x402scan is x402 on Base and Solana. Added Token Terminal as a source. |
