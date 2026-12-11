@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-11 | Added disclosure: no token or equity positions in anything we cover. |
 | 2026-12-11 | Post: AX1 Token Verdict was 53% of x402scan payments over 30 days. Shown with and without it, per the dominance rule. |
 | 2026-12-11 | Keyrock vs Bitquery gap traced mostly to Circle's CCTP bridge contract. Remaining gap open. |
 | 2026-12-11 | Correction: Dec 6 PayAI post compared 7 days to 8. Per-day figures posted as a reply. Equal-window rule added. |
