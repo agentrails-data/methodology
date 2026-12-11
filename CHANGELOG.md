@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-11 | Post: Forter Cyber Week agentic orders 202x in its Dec 1 blog vs 205x on its live page Dec 11 (GMV $11.7B +20% vs $11.8B +21%); base labeled peak season 2025 in one place, Cyber Week 2025 in another. Mid-week 112x-115x figures were secondhand only, not used. |
 | 2026-12-11 | Post: Black Friday agent numbers by base. vs Friday before: Sardine sessions +19%, Stripe Link spend +95%. vs last year: Akamai 65M vs ~4M requests (not directly comparable). Share: Accertify well under 1% of purchases, Triple Whale 5,708 of 35.1M orders. Shopify, Forter, Adobe and Salesforce figures left out (see pull note). Duplicate post deleted. |
 | 2026-12-11 | Post: Black Friday vs Friday before, EIP-3009 USDC on Base and Polygon. Under $1 flat (Base -3%, Polygon +2%). Base $1 and up 314,817 vs 29,773, of which one wallet (0x64e8...2c13) sent 306,744 in 39 minutes; without it +16%. Dune 9290275. First attempt had alt text as the body, deleted and reposted. |
 | 2026-12-11 | Post: Polygon EIP-3009 USDC by size, 7 full days (Dec 4-10). Under $1: 678,399 transfers, top 50 payers 99.64%. Dune 9287652, cross-checked from raw logs in Dune 9287673. Token Terminal 1.6M quoted for context only, not divided. |
