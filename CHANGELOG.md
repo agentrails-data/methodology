@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-11 | Post: Token Terminal's 3.9M weekly agentic payments vs x402scan. TT counts x402 + MPP on many chains; x402scan is x402 on Base and Solana. Added Token Terminal as a source. |
 | 2026-12-11 | Added disclosure: no token or equity positions in anything we cover. |
 | 2026-12-11 | Post: AX1 Token Verdict was 53% of x402scan payments over 30 days. Shown with and without it, per the dominance rule. |
 | 2026-12-11 | Keyrock vs Bitquery gap traced mostly to Circle's CCTP bridge contract. Remaining gap open. |
