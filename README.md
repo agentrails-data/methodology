@@ -25,6 +25,11 @@ Last updated: 2026-12-11
 - 18.3M payments, $2.59B, Aug 2026.
 - Counts every gasless USDC authorization (EIP-3009) on five EVM chains, agent-related or not.
 
+### Token Terminal
+- Used for: agentic payment counts, volume and senders by chain (tokenterminal.com/explorer/agentic-payments).
+- Counts stablecoin payments through x402 and MPP, across more chains than x402scan (Base, Polygon, Arc, Solana, Celo, Algorand, BNB Chain, Tempo and others as of 2026-12-11).
+- Wash filtering not described on the page.
+
 ## Rules
 1. Equal windows, or daily averages, and the post says which.
 2. Payments and dollars reported separately.
