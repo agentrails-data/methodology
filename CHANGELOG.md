@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-12 | Scheduled post (Dec 13): x402scan last 30 days with and without AX1. All 8.89M txns / $2.19M (~$0.25 avg); AX1 4.74M / $89.9K (~$0.02); without AX1 4.15M / $2.10M (~$0.51). AX1 53% of txns, 4% of volume. |
+| 2026-12-12 | Scheduled post (Dec 12 11:00 ET): x402 on Base per x402scan, all time 181.2M txns / $50.3M vs last 30 days 8.39M / $1.93M (4.6% and 3.8% of all time). Matches Base weekly recap figures. Chart drawn by us, not a page screenshot (locale formatting). |
 | 2026-12-12 | Post: Base stablecoin currencies, 22 (Blockworks, through Dec 10, as reported by ETHNews; paywalled, not opened) vs 15 (DefiLlama, USD plus 14 non-USD pegs with supply). DefiLlama non-USD total ~$70.1M vs $4.87B USD-pegged = 1.42%; EUR $53.3M of it. Gap size not stated: unconfirmed whether Blockworks counts USD. Same pull used in replies to @jessepollak and @Dipdas2001. |
 | 2026-12-12 | Post: agent order size by source. Forter $223 vs $99 direct purchases (2.25x), Accertify $209 vs $152.34 all retail orders (1.37x), Triple Whale $148 vs $108 all orders (1.37x, derived from $845K / 5,708 and $3.81B / 35,114,181). Different windows, merchants and comparison groups, not averaged. Reply links the Substack piece. From today, posts carry no source line; sources stay in pull notes. |
 | 2026-12-11 | Post: Forter Cyber Week agentic orders 202x in its Dec 1 blog vs 205x on its live page Dec 11 (GMV $11.7B +20% vs $11.8B +21%); base labeled peak season 2025 in one place, Cyber Week 2025 in another. Mid-week 112x-115x figures were secondhand only, not used. |
