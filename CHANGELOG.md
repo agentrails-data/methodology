@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-12 | Post: Paymentscan crypto commerce, Jun vs Nov 2026. Base $5.89M to $15.83M (+169%), Solana/MoonPay $15.97M to $3.87M (-76%), all chains $21.86M to $19.69M (-10%). Coinbase $5.37M to $14.89M = 96% of Base gain. Circulating chart says +160%, its bars give ~+168%. Earlier Base figure $943K (Crypto Briefing ~Dec 8) = P2P.me alone. Page is beta. Pull note queries/2026-12-12-paymentscan-base-commerce.md |
 | 2026-12-12 | Scheduled post (Dec 13): x402scan last 30 days with and without AX1. All 8.89M txns / $2.19M (~$0.25 avg); AX1 4.74M / $89.9K (~$0.02); without AX1 4.15M / $2.10M (~$0.51). AX1 53% of txns, 4% of volume. |
 | 2026-12-12 | Scheduled post (Dec 12 11:00 ET): x402 on Base per x402scan, all time 181.2M txns / $50.3M vs last 30 days 8.39M / $1.93M (4.6% and 3.8% of all time). Matches Base weekly recap figures. Chart drawn by us, not a page screenshot (locale formatting). |
 | 2026-12-12 | Post: Base stablecoin currencies, 22 (Blockworks, through Dec 10, as reported by ETHNews; paywalled, not opened) vs 15 (DefiLlama, USD plus 14 non-USD pegs with supply). DefiLlama non-USD total ~$70.1M vs $4.87B USD-pegged = 1.42%; EUR $53.3M of it. Gap size not stated: unconfirmed whether Blockworks counts USD. Same pull used in replies to @jessepollak and @Dipdas2001. |
