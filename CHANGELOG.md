@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-12 | Post: agent order size by source. Forter $223 vs $99 direct purchases (2.25x), Accertify $209 vs $152.34 all retail orders (1.37x), Triple Whale $148 vs $108 all orders (1.37x, derived from $845K / 5,708 and $3.81B / 35,114,181). Different windows, merchants and comparison groups, not averaged. Reply links the Substack piece. From today, posts carry no source line; sources stay in pull notes. |
 | 2026-12-11 | Post: Forter Cyber Week agentic orders 202x in its Dec 1 blog vs 205x on its live page Dec 11 (GMV $11.7B +20% vs $11.8B +21%); base labeled peak season 2025 in one place, Cyber Week 2025 in another. Mid-week 112x-115x figures were secondhand only, not used. |
 | 2026-12-11 | Post: Black Friday agent numbers by base. vs Friday before: Sardine sessions +19%, Stripe Link spend +95%. vs last year: Akamai 65M vs ~4M requests (not directly comparable). Share: Accertify well under 1% of purchases, Triple Whale 5,708 of 35.1M orders. Shopify, Forter, Adobe and Salesforce figures left out (see pull note). Duplicate post deleted. |
 | 2026-12-11 | Post: Black Friday vs Friday before, EIP-3009 USDC on Base and Polygon. Under $1 flat (Base -3%, Polygon +2%). Base $1 and up 314,817 vs 29,773, of which one wallet (0x64e8...2c13) sent 306,744 in 39 minutes; without it +16%. Dune 9290275. First attempt had alt text as the body, deleted and reposted. |
