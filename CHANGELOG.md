@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-16 | Replies (8): x402scan past 30 days pulled ~23:20 UTC, all 8.58M txns / $2.05M; AX1 4.30M / $80.5K (50% of txns, 4% of volume); X Pay 1.40M / $20.6K, 564 buyers (~$0.015 each). Forter checkout split, week of Dec 7: 85% store pages, 15% protocol (week of Sep 21: 65% store pages); detection of Muse began Sep 21. Other figures from earlier pull notes. Pull note queries/2026-12-16-replies-x402scan-forter.md |
 | 2026-12-16 | Scheduled post (Dec 16 7:52 PM ET): Visa TAP repo, 6 commits on main, last 2025-10-28 22:43 UTC (16d59bd). README calls it a sample implementation. 12 open PRs not reviewed. Image is a GitHub screenshot. Pull note queries/2026-12-16-visa-tap-repo.md |
 | 2026-12-16 | Post: AP2 handed to FIDO and tagged v0.2 on Apr 28; last commit on main 2026-04-29 16:51 UTC (e1ea56d), 231 days before the post. Spec work in FIDO's Payments Technical Working Group, chaired by Mastercard and Visa members, FIDO membership required. Pull note queries/2026-12-16-ap2-fido-repo.md |
 | 2026-12-16 | Methodology: README rule 4 changed. Amounts under $1 are written in dollar decimals ($0.25), not cents, matching every post since Dec 11; sub-cent amounts keep their real decimals ($0.003). No past post needs a correction. Rule 6 points to rule 4 for amounts under $1. |
