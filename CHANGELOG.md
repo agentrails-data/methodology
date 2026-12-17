@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | CardRails FedNow post edited: line breaks restored ("$370.9B.So" had rendered as a link). Wording and figures unchanged. Alt text added to the 3 posts scheduled for Dec 17. |
 | 2026-12-17 | CardRails post: Visa fiscal Q4 2026 client incentives $5,123M (+21%) vs net revenue $12,139M (+13%); 29.7% of gross ($17,262M), full year 28.5%. 8-K Oct 27. Pull note queries/2026-12-17-visa-client-incentives.md. Scheduled for Dec 17 (CardRails): UPI vs Visa Jul-Sep count, FedNow vs UPI daily, Pix record day; pull notes after they post. |
 | 2026-12-17 | CardRails replies (5): FedNow Q3 to @FRBservices; McKinsey/Artemis stablecoin payment sizes to @KobeissiLetter, @Nick_Researcher, @robiosss; Coinbase onchain checkout series to @brian_armstrong. Pull note queries/2026-12-17-cardrails-replies.md |
 | 2026-12-17 | CardRails post: FedNow Q3 2026, 6,376,467 settled payments (+154% YoY), $370.9B (+21%), average $58,161 vs $122,616 in Q3 2025 (-53%). Fed quarterly statistics, Oct 20 release. Pull note queries/2026-12-17-fednow-q3.md |
