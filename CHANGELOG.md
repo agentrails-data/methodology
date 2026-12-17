@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | AgentRails replies (10, evening), authors followed: Forter checkout split, x402scan 30d, Visa agent rules, Clarity purchase rates, TRM, Bitquery, Stripe Link. No new figures. Pull note queries/2026-12-17-agentrails-replies-evening.md |
 | 2026-12-17 | CardRails post (~6:50 PM ET, posted directly): EBA MiCA stablecoin report (Dec 1, data Sept 30). 45 EMTs, 24 in EUR, 16 with observable market cap; euro EMTs ~1%; USDC 95.03%, USDG 3.77%, EURC 0.68% (chart values as relayed; report text says "more than 95%"). Caveat: CoinGecko global USDC supply, not MiCA-issued only (Ledger Insights). Image made by us. Pull note queries/2026-12-17-eba-mica-emt-share.md |
 | 2026-12-17 | AgentRails post (~6:50 PM ET, posted directly): Microsoft Clarity agent purchase rate by operator, 979 commerce projects, Nov 18-30. Copilot 0.90%, Anthropic 0.71%, Muse 0.20%, OpenAI 0.17%, Google 0.09%; 10,251 / 5,124,831 sessions (~1 in 500). Muse + OpenAI 96.7% of sessions; Copilot + Anthropic 1.8% of sessions, 7.2% of purchases (our math). Image made by us. Pull note queries/2026-12-17-clarity-agent-purchase-rate.md |
 | 2026-12-17 | AgentRails reply to @badfriend (Arc x402 numbers post that cited us): x402scan 30d without the two biggest sellers, 2.87M / $1.83M, ~$0.64 each. Figures from queries/2026-12-17-x402scan-two-sellers.md |
