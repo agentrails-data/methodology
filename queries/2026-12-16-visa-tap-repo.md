@@ -25,4 +25,4 @@ Type: announced vs live. Repo data, no usage data.
 
 Image: GitHub commits page screenshot, cropped, cursor removed, header and footer added by us. No figures changed. Alt text lists every commit.
 Post wording: "Visa's Trusted Agent Protocol repo on GitHub has 6 commits, the last one on Oct 28, 2025. The repo calls itself a sample implementation. TAP is how a merchant checks that an agent is legit before checkout. It doesn't move the money."
-Post: scheduled Dec 16, 2026 7:52 PM ET (Dec 17 00:52 UTC)
+Post: https://x.com/AgentRails_/status/2133364553593630867 (Dec 16, 2026 7:52 PM ET / Dec 17 00:52 UTC)
