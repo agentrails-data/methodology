@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | CardRails replies (5): FedNow Q3 to @FRBservices; McKinsey/Artemis stablecoin payment sizes to @KobeissiLetter, @Nick_Researcher, @robiosss; Coinbase onchain checkout series to @brian_armstrong. Pull note queries/2026-12-17-cardrails-replies.md |
 | 2026-12-17 | CardRails post: FedNow Q3 2026, 6,376,467 settled payments (+154% YoY), $370.9B (+21%), average $58,161 vs $122,616 in Q3 2025 (-53%). Fed quarterly statistics, Oct 20 release. Pull note queries/2026-12-17-fednow-q3.md |
 | 2026-12-17 | Substack issue: The Agent Checkout Specs Have Gone Quiet. ACP last commit Jul 18 (7fdd78d), AP2 last commit Apr 29 (e1ea56d) after the FIDO handoff, Visa TAP 6 commits, last Oct 28, 2025 (16d59bd). Forter store-page share 65% (week of Sep 21) to 85% (week of Dec 7). Overlap with the Dec 12 issue checked and removed. Pull note queries/2026-12-17-substack-agent-checkout-specs.md |
 | 2026-12-17 | Pull note: Visa TAP post link added (posted Dec 16 7:52 PM ET as scheduled). |
