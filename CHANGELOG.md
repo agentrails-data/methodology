@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | AgentRails thread (6 posts, Dec 17 3:45 AM ET): agent dispute rules. Visa Core Rules Oct 24, 2026 sec. 4.1.23 (11 subsections, pp. 263-268): cardholder responsible for the agent's actions (4.1.23.10), no dispute language; Mastercard dev guide: existing chargeback rules apply, agent rules in development; ACP spec: refunds and chargebacks stay with merchant and PSP; Amex Agent Purchase Protection, registered agents "coming soon"; x402 99.6% USDC (TRM), no chargeback. Image made by us, queries/img/2026-12-17-agent-disputes-card.png. Pull note queries/2026-12-17-agent-dispute-rules.md |
+| 2026-12-17 | Substack issue: Visa wrote 11 rules for AI agents. None of them settle a dispute. Same sources as the thread. Free for everyone. Overlap with earlier issues checked (none on dispute rules). Pull note queries/2026-12-17-agent-dispute-rules.md |
 | 2026-12-17 | AgentRails quote post on @arc's 90-day update: USDC supply $1.8B (Arc) vs x402 + MPP payments on Arc over 90 days, 4.0M / $11.6K, ~$0.003 each (Token Terminal, pulled ~03:00 UTC). Pull note queries/2026-12-17-arc-usdc-vs-agent-payments.md |
 | 2026-12-17 | CardRails quote post on FedNow cross-border (Jan 4, 2027 start): Q3 2026 figures from queries/2026-12-17-fednow-q3.md. |
 | 2026-12-17 | CardRails FedNow post edited: line breaks restored ("$370.9B.So" had rendered as a link). Wording and figures unchanged. Alt text added to the 3 posts scheduled for Dec 17. |
