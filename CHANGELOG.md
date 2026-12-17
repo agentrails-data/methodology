@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | Substack issue: The Agent Checkout Specs Have Gone Quiet. ACP last commit Jul 18 (7fdd78d), AP2 last commit Apr 29 (e1ea56d) after the FIDO handoff, Visa TAP 6 commits, last Oct 28, 2025 (16d59bd). Forter store-page share 65% (week of Sep 21) to 85% (week of Dec 7). Overlap with the Dec 12 issue checked and removed. Pull note queries/2026-12-17-substack-agent-checkout-specs.md |
+| 2026-12-17 | Pull note: Visa TAP post link added (posted Dec 16 7:52 PM ET as scheduled). |
 | 2026-12-16 | Replies (8): x402scan past 30 days pulled ~23:20 UTC, all 8.58M txns / $2.05M; AX1 4.30M / $80.5K (50% of txns, 4% of volume); X Pay 1.40M / $20.6K, 564 buyers (~$0.015 each). Forter checkout split, week of Dec 7: 85% store pages, 15% protocol (week of Sep 21: 65% store pages); detection of Muse began Sep 21. Other figures from earlier pull notes. Pull note queries/2026-12-16-replies-x402scan-forter.md |
 | 2026-12-16 | Scheduled post (Dec 16 7:52 PM ET): Visa TAP repo, 6 commits on main, last 2025-10-28 22:43 UTC (16d59bd). README calls it a sample implementation. 12 open PRs not reviewed. Image is a GitHub screenshot. Pull note queries/2026-12-16-visa-tap-repo.md |
 | 2026-12-16 | Post: AP2 handed to FIDO and tagged v0.2 on Apr 28; last commit on main 2026-04-29 16:51 UTC (e1ea56d), 231 days before the post. Spec work in FIDO's Payments Technical Working Group, chaired by Mastercard and Visa members, FIDO membership required. Pull note queries/2026-12-16-ap2-fido-repo.md |
