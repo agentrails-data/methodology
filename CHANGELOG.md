@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | CardRails scheduled posts (pull notes written before URLs were captured; links to be added): UPI vs Visa Jul-Sep counts (72.2B vs 74.2B, 97%), FedNow average day vs UPI (~7 seconds), Pix record Dec 4 (330.5M, R$188.2B). queries/2026-12-17-upi-vs-visa.md, -fednow-vs-upi.md, -pix-record.md |
 | 2026-12-17 | Substack issue (paid subscribers only, free preview of intro and terms added after the first send): Cloudflare's $8.6B AI deal is for CPUs. 8-K: ~$7.9B CPU compute payments, ~$2.3B capex, 45% of capacity by end of Q2 FY27; $750M+ cloud services; 2026 guide +$30M at the low end. CoreWeave $4.3B loan / 59,688 GB300 = ~$72K per GPU (DCD). Pull note queries/2026-12-17-substack-cloudflare-cpu-deal.md |
 | 2026-12-17 | CardRails replies (10): UPI Nov avg ~Rs 1,259 (our math, NPCI figures as relayed, not re-checked), Fed payments study 2024 figures, Pix Dec 4 record 330.5M, Allium B2B $27.4B/month, DefiLlama supply, Kalshi 2% debit fee, Stripe $1.9T 2025. Pull note queries/2026-12-17-cardrails-replies-pm.md |
 | 2026-12-17 | CardRails post (12:27 PM ET, posted directly): Federal Reserve Payments Study detailed data, CY2024. Cards 175.4B / $10.94T; remote 38.4% of count, 55.9% of value; contactless 22.5% (2022) to 46.6% (2024) of in-person chip payments; mobile wallets 27.2B / $0.95T, +35.1%/yr; ~94% of in-person wallet purchases were taps; P2P 13.5B / $2.37T, +18.6%/yr. Image made by us. Pull note queries/2026-12-17-fed-payments-study-2024.md |
