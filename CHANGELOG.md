@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | Substack issue (CardRails, 7:47 PM ET, free for everyone): The biggest euro stablecoin depends on which tracker you ask. EBA MiCA report (CoinGecko-based shares) vs DefiLlama/CoinGecko/Etherscan after the Dec 16 500M EURCV mint. Pull note queries/2026-12-17-substack-euro-stablecoin-trackers.md |
 | 2026-12-17 | CardRails replies to core list (2): @sardine (Forter 205x, $223 vs $99), @patrickc (Stripe Link Black Friday +95%/+71%/+49%). Pull note queries/2026-12-17-cardrails-core-replies-night.md |
 | 2026-12-17 | Substack issue (7:33 PM ET, free for everyone): Which AI agents actually buy? Clarity operator table (Nov 18-30) vs Forter agent order share (Dec 10-16, 90d), checkout method by agent. Pull note queries/2026-12-17-substack-which-agents-buy.md |
 | 2026-12-17 | AgentRails replies to core list (2): @brian_armstrong (Bitquery Aug x402 count vs dollars), @soupsranjan (Clarity 1 in 500, Accertify under 1%). No new figures. Pull note queries/2026-12-17-agentrails-core-replies-night.md |
