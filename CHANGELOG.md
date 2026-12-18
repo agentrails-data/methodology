@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | Substack issue (7:33 PM ET, free for everyone): Which AI agents actually buy? Clarity operator table (Nov 18-30) vs Forter agent order share (Dec 10-16, 90d), checkout method by agent. Pull note queries/2026-12-17-substack-which-agents-buy.md |
+| 2026-12-17 | AgentRails replies to core list (2): @brian_armstrong (Bitquery Aug x402 count vs dollars), @soupsranjan (Clarity 1 in 500, Accertify under 1%). No new figures. Pull note queries/2026-12-17-agentrails-core-replies-night.md |
 | 2026-12-17 | CardRails post (~7:12 PM ET, posted directly): EURCV vs EURC by tracker after the Dec 16 500M EURCV mint (3 Ethereum txs, one address). DefiLlama EURCV $712.85M vs EURC $516.46M; CoinGecko EURCV 170.9M circulating of 670.2M total vs EURC 484.0M; Etherscan 640.6M EURCV on Ethereum. EBA shares use CoinGecko. Image made by us. Pull note queries/2026-12-17-eurcv-vs-eurc-trackers.md |
 | 2026-12-17 | CardRails replies (10, evening), tagged by circle (stablecoin 4, card networks 3, real-time 1, wallets/P2P 2), authors followed. No new figures. Pull note queries/2026-12-17-cardrails-replies-evening.md |
 | 2026-12-17 | AgentRails replies (10, evening), authors followed: Forter checkout split, x402scan 30d, Visa agent rules, Clarity purchase rates, TRM, Bitquery, Stripe Link. No new figures. Pull note queries/2026-12-17-agentrails-replies-evening.md |
