@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-17 | AgentRails reply to @hoshirolabs under the Clarity purchase-rate post (~11:00 PM ET): Clarity has no funnel-stage split; Forter week of Dec 7, 85% store pages / 15% protocol. No new figures (queries/2026-12-16-replies-x402scan-forter.md). Author followed. |
 | 2026-12-17 | CardRails post (~10:51 PM ET, posted directly): Block admits BSA violations at Cash App, 3-year DPA with DOJ (Dec 17). $964,432,110 total = $764,432,110 forfeiture + $200M fine credited for 2025 regulatory payments; no monitor (Block statement). Nov 2019 - Mar 2023: no per-SSN account cap until Jan 2023; $2B+ fraudulent UI deposits by Jul 2020; 50%+ of ACH in were fraud proceeds Sept 2020 - May 2021 (~70% Jan 2021); 47% of bitcoin P2P volume ($424M) tied to suspended/terminated users. Image made by us. Pull note queries/2026-12-17-block-cashapp-doj-dpa.md |
 | 2026-12-17 | CardRails replies (9, late night), tagged by circle (stablecoin 3, stablecoin cards 4, real-time 2); 5 liked + followed, 5 followed only. No new figures; leads listed for later checks. Pull note queries/2026-12-17-cardrails-replies-late.md |
 | 2026-12-17 | Substack issue (CardRails, 7:47 PM ET, free for everyone): The biggest euro stablecoin depends on which tracker you ask. EBA MiCA report (CoinGecko-based shares) vs DefiLlama/CoinGecko/Etherscan after the Dec 16 500M EURCV mint. Pull note queries/2026-12-17-substack-euro-stablecoin-trackers.md |
