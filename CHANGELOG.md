@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-18 | Substack issue (AgentRails, 12:37 AM ET, free for everyone): Banks say yes to AI agents. Shoppers don't come back. Signifyd auth 93.9% vs 92.8%, AOV by agent, ~1 in 5 repeat in 12 weeks; Forter orders/spend shares; Amex (Klyszeiko, via @MTSlive clip) 1 in 3 cards made a second agent purchase. Pull note queries/2026-12-18-substack-auth-aov-repeat.md |
 | 2026-12-18 | AgentRails replies (9, 12:30-1:30 AM ET, one-liners): 8 small/mid (@xshivank, @MTSlive, @briancoords, @oost_marcel, @emmacui, @TreyTitone, @RihardJarc, @anneleeskates) + 1 core (@eric_seufert). 2 like + follow only; 4 skipped as already replied. No new figures. Pull note queries/2026-12-18-agentrails-replies-early.md |
 | 2026-12-18 | AgentRails post (12:18 AM ET, posted directly): Signifyd bank authorization Sep-Nov, agent-led 93.9% vs human-led 92.8%; Signifyd AOV Grok $232, ChatGPT $226, all agents $172; Forter Sep 18 - Dec 16 orders/spend share Grok 19%/23%, Google 2%/<1%. Image made by us. Pull note queries/2026-12-18-signifyd-auth-grok-aov.md |
 | 2026-12-18 | CardRails post scheduled in X for Dec 18 8:30 AM ET: Birdeye stablecoin card spend $11B Jan 1 - Dec 5 (3.3x), $576M Jan to $1.48B Nov; Base 28% of card spend vs ~2% of supply, Ethereum 6% vs 46%; RedotPay share ~75% (2025) to 36%. Via TokenPost. Image made by us. Pull note queries/2026-12-18-birdeye-stablecoin-card-spend.md |
