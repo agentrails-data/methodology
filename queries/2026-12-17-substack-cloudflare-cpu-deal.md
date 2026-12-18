@@ -23,3 +23,6 @@ Type: Substack issue. Paid subscribers only, with a free preview (intro and "The
 - $7.9B / $2.3B = ~3.4x contract payments per dollar of capex, before power, space and opex.
 - 2026 guide change: $2.993B - $2.963B = $30M at the low end.
 - CoreWeave: $4.3B / 59,688 = ~$72.0K of loan per GPU.
+
+## Unpublished (2026-12-18 ~08:05 UTC)
+Taken down from agentrails.substack.com (Unpublish, not deleted). Reason: compute-infrastructure topic, outside AgentRails' scope (agent payments). The emailed copy can't be recalled. Figures were not wrong; no correction needed.
