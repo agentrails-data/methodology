@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-18 | CardRails post (12:48 AM ET, posted directly): Hong Kong FPS live on UnionPay QR since Dec 14, 100M+ merchants, 40+ markets, HK$10,000/day cap; FPS 22M+ registrations (7.5M people), HK$16.2B/day avg in 2026; 19.52M registrations end-Feb. Plus 6 one-line replies, 2 like + follow; one reply corrected (deleted and reposted). Image made by us. Pull note queries/2026-12-18-cardrails-hk-fps-unionpay.md |
 | 2026-12-18 | Substack issue (AgentRails, 12:37 AM ET, free for everyone): Banks say yes to AI agents. Shoppers don't come back. Signifyd auth 93.9% vs 92.8%, AOV by agent, ~1 in 5 repeat in 12 weeks; Forter orders/spend shares; Amex (Klyszeiko, via @MTSlive clip) 1 in 3 cards made a second agent purchase. Pull note queries/2026-12-18-substack-auth-aov-repeat.md |
 | 2026-12-18 | AgentRails replies (9, 12:30-1:30 AM ET, one-liners): 8 small/mid (@xshivank, @MTSlive, @briancoords, @oost_marcel, @emmacui, @TreyTitone, @RihardJarc, @anneleeskates) + 1 core (@eric_seufert). 2 like + follow only; 4 skipped as already replied. No new figures. Pull note queries/2026-12-18-agentrails-replies-early.md |
 | 2026-12-18 | AgentRails post (12:18 AM ET, posted directly): Signifyd bank authorization Sep-Nov, agent-led 93.9% vs human-led 92.8%; Signifyd AOV Grok $232, ChatGPT $226, all agents $172; Forter Sep 18 - Dec 16 orders/spend share Grok 19%/23%, Google 2%/<1%. Image made by us. Pull note queries/2026-12-18-signifyd-auth-grok-aov.md |
