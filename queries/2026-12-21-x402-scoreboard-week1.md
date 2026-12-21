@@ -61,3 +61,37 @@ Percentages under rule 6 (whole numbers, except under 10%). The first draft of t
 
 - "Adjusted" volume (self-transfers, same-entity loops, test payments removed) needs on-chain data. Not in this edition.
 - Median and P90 ticket need payment-level data; x402scan's seller list gives per-seller totals only.
+
+## Substack, Dec 21, 08:17 UTC (3:17 AM ET)
+
+"More than half of x402's money last week went to addresses with no x402 service." Paid, paywall after a two-paragraph opening, free preview to free subscribers. https://agentrails.substack.com/p/more-than-half-of-x402s-money-last
+
+Same 7-day pull (re-read 08:10 UTC, totals unchanged: 4,751 sellers, 1,763,608 payments, $274,211).
+
+### Top 10 sellers by dollars
+
+| # | Seller | Chain | Facilitator | Payments | Dollars | Buyers | Identification |
+|---|---|---|---|---|---|---|---|
+| 1 | 3MZVk9...9kNfYX | Solana | Coinbase | 39 | $49,820 | 11 | x402scan resources: laso.finance (prepaid cards, push-to-card, gift cards, ACH, Venmo/PayPal payouts; priced up to $10,000), plus Moonbeam and Taifoon routes for laso-finance. All-time on x402scan: ~$1.08M, 613 requests, 118 buyers |
+| 2 | 0xc7c6...c4ff | Base | Coinbase | 543 | $43,895 | 188 | No x402scan resource. Basescan: EOA, no tag, funded by an address labeled "Gate 1" |
+| 3 | 7xvu...VDVP | Solana | Coinbase | 351 | $27,009 | 28 | No x402scan resource. Solscan page did not load |
+| 4 | 0xfa02...ac82 | Base | FluxA | 1 | $20,000 | 1 | No x402scan resource. Basescan tags "Binance", "Binance Deposit Address" (stored copy dated Nov 28) |
+| 5 | 0x5996...f39e | Base | Coinbase | 30 | $19,246 | 3 | No x402scan resource. Basescan tag "REPPO: Deployer", ENS reppodao.eth |
+| 6 | 0x7284...2d299c | Base | Coinbase | 982,192 | $18,108 | 1,168 | AX1 (ax1.vc, console.ax1.vc) |
+| 7 | 5Axx...cNjG | Solana | Coinbase | 749 | $17,649 | 3 | No x402scan resource. Solscan: no label |
+| 8 | 0xffde...6003 | Base | Coinbase | 9 | $9,519 | 2 | No x402scan resource. Basescan: EOA, no tag |
+| 9 | 0x47d3...9dda | Base | Coinbase | 3,825 | $8,271 | 26 | x402.dtelecom.org |
+| 10 | 0xbe87...1db2 | Base | FluxA | 34 | $8,134 | 5 | No x402scan resource. Basescan: EOA, no tag |
+
+Also among the 13 sellers averaging $100+: 0xcc74...8ae3, web3map.ink "Web3Map Max" subscription (priced $199.90 to $1,702.48), 12 payments, $5,708, 12 buyers.
+
+"No x402 resource" = x402scan's resources page for the address lists no origin. It does not mean the seller isn't a real business.
+
+### Arithmetic
+
+- Listed (Laso, AX1, dTelecom): $76,199 / $274,211 = 27.8% -> "28%"
+- Unlisted seven: $145,452 / $274,211 = 53.0% -> "53%"
+- Averages: all $0.155; ex AX1+X Pay $252,451 / 626,672 = $0.403; ex 13 big-ticket $157,776 / 1,763,467 = $0.089; ex both $136,016 / 626,531 = $0.217
+- Chains (seller chain sets): Base 4,411 sellers, 1,652,904 payments (93.7%), $177,109 (64.6%), $0.107 avg; Solana 340 sellers, 110,704 payments (6.3%), $97,102 (35.4%), $0.877 avg
+- Solana top 3 (Laso, 7xvu, 5Axx): $94,478 / $97,102 = 97.3%
+- Facilitator sets: Coinbase only $219,901 (80.2%), 1,591,120 payments (90.2%); FluxA only $32,952 (12.0%), 17,434 payments; mrdn $11,414; PayAI only $6,203, 104,492 payments; multi-facilitator sellers ~$1.2K (<1%)
