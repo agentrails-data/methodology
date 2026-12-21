@@ -1,6 +1,6 @@
 # 2026-12-21 x402 on Base, what a 280-day census can prove
 
-Account: @AgentRails_. Post (posted directly, with image): https://x.com/AgentRails_/status/2134970907131363333, 2026-12-21 11:15 UTC (6:15 AM ET).
+Account: @AgentRails_. Post (posted directly, with image): https://x.com/AgentRails_/status/2134976654170796457, 2026-12-21 11:37 UTC (6:37 AM ET). Replaces 2134970907131363333 (11:15 UTC, deleted, see Correction).
 
 ## Source
 
@@ -46,7 +46,7 @@ Value split, sums to $44,121,383.81:
 
 ## Correction (rule 6)
 
-The first version (status 2134970907131363333) printed 136.7M, $187,861, 21.2% and 63.8%, and the image showed two-decimal percentages and $23.86M. Rule 6 calls for three significant figures and whole-number percentages at 10% and up. Figures are correct; formatting is not. Fix: delete and repost with ~137M, ~$188K, 21%, 64% and a redrawn image, next time @AgentRails_ is active. The repost URL goes in the change log.
+The first version (status 2134970907131363333) printed 136.7M, $187,861, 21.2% and 63.8%, and the image showed two-decimal percentages and $23.86M. Rule 6 calls for three significant figures and whole-number percentages at 10% and up. Figures are correct; formatting is not. Fixed: deleted ~11:37 UTC and reposted with ~137M, ~$188K, 21%, 64% and a redrawn image (legend $23.9M 54%, $7.42M 17%, $12.6M 29%, $188K 0.43%; rounded shares sum to ~100.4%). Repost: https://x.com/AgentRails_/status/2134976654170796457
 
 ## Solana (not used)
 
