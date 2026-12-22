@@ -1,0 +1,20 @@
+# 2026-12-22 Amazon and Instinct, where the agent stops
+
+Account: @AgentRails_. Post (posted directly, with image): https://x.com/AgentRails_/status/2135196351436890161, 2026-12-22 02:10 UTC (Dec 21, 9:10 PM ET). Image made by us: queries/img/2026-12-22-amazon-instinct.jpg
+
+## Sources, read 2026-12-22 ~02:05 UTC
+
+- Amazon, Dec 21, 2026: https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping
+- Forter Intelligence, Agentic BFCM 2026, updated Dec 20, 2026: https://ai.forter.com/agentic-bfcm
+- "First time" and the September Muse block: press reports (CNBC, Fortune, PPC Land), not Amazon's post.
+
+## Claims
+
+| As posted | Source |
+|---|---|
+| Amazon picks over iMessage and RCS; purchase finished on Amazon's site or app | Amazon. The post describes a link out to Amazon and says logged-in customers can check out there |
+| Instinct can't check out on Amazon | Our reading of the same post, matching press reports |
+| On other stores Instinct fills in the checkout and places the order | Forter: Instinct is listed as a scraper agent that drives the store's own pages |
+| Instinct 7%, Muse 51% of agent orders, Dec 14-20 | Forter, last 7 days. Also Grok 21%, ChatGPT 16%, Claude Duet 3%, Google 2% |
+
+Limits: shares are agent orders Forter identified on its own merchant network, not the whole market.
