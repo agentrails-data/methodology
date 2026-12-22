@@ -1,6 +1,6 @@
 # 2026-12-22 Instacart checkout by AI app, and EBA bank survey
 
-Account: @AgentRails_. Two posts scheduled in X for Dec 22, with images made by us: Instacart 9:23 AM ET, EBA 11:07 AM ET. Links to be added once they are live.
+Account: @AgentRails_. Two posts scheduled in X for Dec 22, with images made by us: Instacart 9:23 AM ET, EBA 11:07 AM ET. Live: https://x.com/AgentRails_/status/2135380588290871533 (Instacart), https://x.com/AgentRails_/status/2135406760328306862 (EBA).
 
 ## Instacart, read 2026-12-22 ~11:50 UTC
 
