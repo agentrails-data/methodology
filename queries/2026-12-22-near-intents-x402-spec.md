@@ -28,3 +28,10 @@ Account: @AgentRails_. Post (posted directly, with image): https://x.com/AgentRa
 | @Bankless | Spec only, no code in the repo, same check |
 | @MerlinEgalite | x402scan past 7 days, $274,211 across 4,751 sellers; less the top 10 ($221,651) = $52,560 / 4,741 = ~$11 each (our math). queries/2026-12-21-x402-scoreboard-week1.md |
 | @IkerNear | Question on how the refund fee is set. No figures; $0.01 call is our illustration |
+
+## Replies, 2026-12-22 03:43-03:53 UTC
+
+| To | Figures and source |
+|---|---|
+| @Mubaraqkhan | Same spec: a client must not fund a new quote while an operation is pending; `REFUNDED` is net of `refundFee`. "Free to try again" is our reading: we found no limit on retries after a refund |
+| @AgentBotega | Separate topic. $323 / 74,158 = $0.004356, posted as $0.0044. Their post says $0.0049. Both inputs are theirs, not checked against Base data |
