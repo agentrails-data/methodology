@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-23 | Correction: AgentRails Substack "You can stop an AI agent's next payment. The last one is harder." updated. x402 reverted its price check at 11:12 UTC (commit ca9f6bb6); two paragraphs and the first image changed, correction note added. Pull note: queries/2026-12-23-substack-stopping-an-agent.md |
 | 2026-12-23 | Correction: AgentRails Substack "Amazon let an AI agent in. It kept the checkout." updated. Sponsored listings may show only after a shopper clicks through to Amazon, not inside Instinct (Amazon, via The Aisle's Dec 21 correction). Pull note: queries/2026-12-22-amazon-instinct.md |
 | 2026-12-23 | AgentRails replies (5, 13:18-13:19 UTC / 8:18-8:19 AM ET): ryanmcraver, juokaz, pavanincredible (Deepwater checkout test), sytaylor, StripeCrypto (OpenRouter agent credit purchases). 1 new follow, plus 10 like + follow. Pull note: queries/2026-12-23-deepwater-agent-checkouts.md |
 | 2026-12-23 | AgentRails scheduled post for 15:20 UTC / 10:20 AM ET (X scheduler), with image: Deepwater's real checkout test, Grok Bot 8 of 9, Instinct 5, Muse 3, Gemini 1; Muse 0 of 6 outside delivery apps (split is our math). Pull note: queries/2026-12-23-deepwater-agent-checkouts.md |
