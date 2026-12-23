@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-23 | AgentRails Substack (23:00 UTC / 6:00 PM ET), paid, paywall after a two-paragraph opening: "Your AI agent buys the wrong thing. Everyone's contract points at someone else." https://agentrails.substack.com/p/your-ai-agent-buys-the-wrong-thing . Pull note: queries/2026-12-23-agent-liability-terms.md |
 | 2026-12-23 | AgentRails reply (22:57 UTC / 5:57 PM ET) to patrickc: OpenRouter docs, same idempotency key doesn't prevent a second transfer. No new figures. Pull note: queries/2026-12-23-agent-liability-terms.md |
 | 2026-12-23 | AgentRails scheduled post for Dec 24, 14:40 UTC / 9:40 AM ET (X scheduler), with image: Razorpay ACE, 5,000+ Indian brands on ChatGPT, Claude, and Grok; shopper approves the order; volume not disclosed. Pull note: queries/2026-12-24-razorpay-ace.md |
 | 2026-12-23 | AgentRails replies (2, 22:53-22:54 UTC / 5:53-5:54 PM ET): aetherlabco (Shopify payment authorization record), TadaPay_ai (no new figures). Pull note: queries/2026-12-23-agent-liability-terms.md |

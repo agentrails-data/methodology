@@ -27,3 +27,13 @@ Type: contract terms, not usage data. No dispute or loss volumes. All pages belo
 | @aetherlabco https://x.com/AgentRails_/status/2135871547902668947 | 22:53 | Shopify payment authorization record (Nov 25), from the Dec 20 dispute rules post |
 | @TadaPay_ai https://x.com/AgentRails_/status/2135871680887275925 | 22:54 | No new figures |
 | @patrickc https://x.com/AgentRails_/status/2135872408808730826 | 22:57 | OpenRouter agent credit purchase docs, read 2026-12-22: queries/2026-12-22-payai-and-openrouter.md |
+
+## Substack, 2026-12-23
+
+"Your AI agent buys the wrong thing. Everyone's contract points at someone else." 23:00 UTC (6:00 PM ET), paid, paywall after two paragraphs: https://agentrails.substack.com/p/your-ai-agent-buys-the-wrong-thing
+
+Extra sources:
+- Amex agentic commerce page, read again 2026-12-23 ~22:59 UTC: Agent Purchase Protection described as "In the future," registered agent list "Coming soon." https://www.americanexpress.com/en-us/company/agentic-commerce/
+- Bank agreements, Visa 4.1.23, NYDFS letter: queries/2026-12-20-bank-terms-vs-regulators.md, queries/2026-12-20-bank-ai-agent-terms.md, queries/2026-12-17-agent-dispute-rules.md
+- Regulation E definition: 12 CFR 1005.2(m), https://www.consumerfinance.gov/rules-policy/regulations/1005/2/ . No waiver of rights: 15 U.S.C. 1693l, via National Law Review, https://natlawreview.com/article/ai-fintech-consumer-financial-services-and-small-business-finance-looking-ahead
+- "The bank isn't on the hook in either case" is our reading of BPI's principle 7.
