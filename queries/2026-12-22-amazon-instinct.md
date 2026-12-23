@@ -22,3 +22,5 @@ Limits: shares are agent orders Forter identified on its own merchant network, n
 ## Substack, same day
 
 https://agentrails.substack.com/p/amazon-let-an-ai-agent-in-it-kept (paid). Added figures: Instinct 9% of agent orders and 9% of agent spend over 90 days (Sep 22 - Dec 20), average order $233, same as all agents (Forter). Shinn's 20% to 30% comment: Bloomberg, read in Fortune (Dec 21). Sponsored listings: The Aisle, read as Techmeme's summary only. 20% x $233 = $46.60, posted as about $47 (our math).
+
+**Correction, 2026-12-23:** the Substack issue said sponsored listings could show up inside Instinct. The Aisle corrected its report on Dec 21 after Amazon said shoppers may see them only after clicking through to Amazon (https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads). Issue updated with a correction note. The X post never mentioned ads.
