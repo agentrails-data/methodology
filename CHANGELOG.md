@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-23 | AgentRails scheduled post for 17:07 UTC / 12:07 PM ET (X scheduler), with image: Base's record month for tracked stablecoin payments ($1.396B through Dec 22), agent payments $413K to $30.3K a day, November vs Dec 1-22 (Paymentscan; daily averages are our math). Corrected before publishing from unequal windows to daily averages. Pull note: queries/2026-12-23-base-record-month-agent-share.md |
+| 2026-12-23 | AgentRails replies (6, 15:22-15:24 UTC / 10:22-10:24 AM ET): MalikKashif1600 (arXiv:2606.26028), octiohq (nginx proxy buffer default), TamilCrypt0 (agent share on Base), SolRishu (CoinDesk, November agent volume), x402fizzl (their data without the top address), Web3MapInk (question only). 10 new follows. Pull note: queries/2026-12-23-base-record-month-agent-share.md |
 | 2026-12-23 | Correction: AgentRails Substack "You can stop an AI agent's next payment. The last one is harder." updated. x402 reverted its price check at 11:12 UTC (commit ca9f6bb6); two paragraphs and the first image changed, correction note added. Pull note: queries/2026-12-23-substack-stopping-an-agent.md |
 | 2026-12-23 | Correction: AgentRails Substack "Amazon let an AI agent in. It kept the checkout." updated. Sponsored listings may show only after a shopper clicks through to Amazon, not inside Instinct (Amazon, via The Aisle's Dec 21 correction). Pull note: queries/2026-12-22-amazon-instinct.md |
 | 2026-12-23 | AgentRails replies (5, 13:18-13:19 UTC / 8:18-8:19 AM ET): ryanmcraver, juokaz, pavanincredible (Deepwater checkout test), sytaylor, StripeCrypto (OpenRouter agent credit purchases). 1 new follow, plus 10 like + follow. Pull note: queries/2026-12-23-deepwater-agent-checkouts.md |
