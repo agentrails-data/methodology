@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-23 | AgentRails Substack (10:34 UTC / 5:34 AM ET), paid, paywall after a two-paragraph opening: "You can stop an AI agent's next payment. The last one is harder." https://agentrails.substack.com/p/you-can-stop-an-ai-agents-next-payment . Pull note: queries/2026-12-23-substack-stopping-an-agent.md |
 | 2026-12-23 | AgentRails replies (4, 10:28-10:30 UTC / 5:28-5:30 AM ET): patnir (52,334 x402 directory listings on Dec 22 vs 4,751 sellers paid in 7 days on x402scan), syra_agent (arXiv:2607.12575, about 85% circular or between linked wallets), Mb_you_know (Cardano code in the TypeScript and Python x402 SDKs, none in Go), jeff_weinstein (Stripe agentic token revoke). Pull note: queries/2026-12-23-stripe-agentic-token-revoke.md |
 | 2026-12-23 | AgentRails scheduled post for 13:47 UTC / 8:47 AM ET (X scheduler), with image: revoking a Stripe shared payment token doesn't cancel credentials already returned. Pull note: queries/2026-12-23-stripe-agentic-token-revoke.md |
 | 2026-12-23 | AgentRails reply (05:30 UTC / 12:30 AM ET) to RebeccaAAlden: NEAR Intents x402 spec, a deposit blocked by compliance screening is held, not returned automatically. https://x.com/AgentRails_/status/2135608847360569555 . Pull note: queries/2026-12-23-x402-price-check.md |
