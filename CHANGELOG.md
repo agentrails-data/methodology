@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | AgentRails reply (18:35 UTC / 1:35 PM ET) to HorizonPulseAPI: question on repeat wallets, no figures. Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
+| 2026-12-24 | AgentRails post (18:34 UTC / 1:34 PM ET, posted directly, with image): Meta charges outside AI assistants $0.0625 per WhatsApp reply in Brazil vs $0.0068 for other businesses; UK $0.022 for both. https://x.com/AgentRails_/status/2136168740035420557 . Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails post (12:42 UTC / 7:42 AM ET, posted directly, with image): MPPscan all time, one listing is $352.2K of $456.3K (77%) and 208.5K of 225.8K agents. https://x.com/AgentRails_/status/2136080053062828468 . Pull note: queries/2026-12-24-mppscan-30-day-volume.md |
 | 2026-12-24 | AgentRails Substack (12:41 UTC / 7:41 AM ET), paid, paywall after a two-paragraph opening: "MPP did $7,107 in 30 days. One OpenRouter top-up can be $10,000." https://agentrails.substack.com/p/mpp-did-7107-in-30-days-one-openrouter . Pull note: queries/2026-12-24-mppscan-30-day-volume.md |
 | 2026-12-24 | AgentRails replies (7, 12:23-12:27 UTC / 7:23-7:27 AM ET): cuysheffield (MPPscan, AIsa 49.6K vs OpenRouter 285 payments, 7 days), 0xgilllee (Enterprise Onchain, $19.1M paid, 26% looked like real buying), stripe (OpenRouter $10,000 cap vs ~$0.014 average on MPPscan), termix_ai (Enterprise Onchain, 61% circular), awxjack (EBA, 65% use AI agents, 5% for payments), KasGateHQ (x402 price check reverted), runmothai (OpenRouter cap, question). 12 new follows. Pull note: queries/2026-12-24-mppscan-30-day-volume.md |
