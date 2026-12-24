@@ -55,3 +55,22 @@ State of Agents 2026, data as of 2026-12-01: https://www.enterpriseonchain.com/s
 | @runmothai | https://x.com/AgentRails_/status/2136076177261699078 | OpenRouter docs |
 
 New follows: @0xgilllee, @curiosahil, @awxjack, @axelar, @MPP32_dev, @wislacode, @Austinxlab, @eliascrp2, @AverinKai, @Nxtlvl, @LordOfAlts, @resumenejecutiv.
+## Second post and Substack: all-time view
+
+Post, 2026-12-24 12:42 UTC / 7:42 AM ET, with image: https://x.com/AgentRails_/status/2136080053062828468
+
+Substack, 12:41 UTC / 7:41 AM ET, paid, paywall after a two-paragraph opening: https://agentrails.substack.com/p/mpp-did-7107-in-30-days-one-openrouter
+
+MPPscan, "All" servers, all time, read 2026-12-24 12:39 UTC:
+
+| | Payments | Dollars | Agents |
+|---|---|---|---|
+| Everything | 5.4M | $456.3K | 225.8K |
+| Largest listing by dollars | 1.4M | $352.2K | 208.5K |
+| OpenRouter | 59.5K | $300.19 | 962 |
+
+Our math: 352.2 / 456.3 = 77%. Everyone else is about $104K and about 4.0M payments. $10,000 / $300.19 = about 33x. The largest listing showed as last active 25 days ago.
+
+Enterprise Onchain describes one seller behind most of MPP's circular money but doesn't name it. We haven't matched it to any MPPscan listing, so the post and the Substack leave the listing's name out.
+
+Also used in the Substack: Lumière PayCheck, about 581,000 SDK-tagged MPP payments and about $10,400, Oct 28 to Nov 27 (https://dev.to/book0feli/we-started-grading-mpp-endpoints-heres-what-1226-of-them-look-like-222). It sells endpoint checks to MPP sellers. Not independently checked.
