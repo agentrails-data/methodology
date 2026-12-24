@@ -50,3 +50,7 @@ Posted 18:34 UTC / 1:34 PM ET, with image (queries/img/2026-12-24-whatsapp-ai-re
 ## Reply
 
 @HorizonPulseAPI, 18:35 UTC, a question, no figures: https://x.com/AgentRails_/status/2136168902438863232
+
+@hugomercierooo, 18:37 UTC, Brazil rates from the table above: https://x.com/AgentRails_/status/2136169517235773767
+
+> And in Brazil, where you can stay, Meta's rate card has outside assistants paying $0.0625 a reply. Other businesses pay $0.0068.

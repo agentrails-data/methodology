@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | AgentRails reply (18:37 UTC / 1:37 PM ET) to hugomercierooo: Meta's Brazil rates, $0.0625 vs $0.0068 per reply. 1 new follow. https://x.com/AgentRails_/status/2136169517235773767 . Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails reply (18:35 UTC / 1:35 PM ET) to HorizonPulseAPI: question on repeat wallets, no figures. Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails post (18:34 UTC / 1:34 PM ET, posted directly, with image): Meta charges outside AI assistants $0.0625 per WhatsApp reply in Brazil vs $0.0068 for other businesses; UK $0.022 for both. https://x.com/AgentRails_/status/2136168740035420557 . Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails post (12:42 UTC / 7:42 AM ET, posted directly, with image): MPPscan all time, one listing is $352.2K of $456.3K (77%) and 208.5K of 225.8K agents. https://x.com/AgentRails_/status/2136080053062828468 . Pull note: queries/2026-12-24-mppscan-30-day-volume.md |
