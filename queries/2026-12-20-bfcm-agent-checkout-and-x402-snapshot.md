@@ -21,6 +21,8 @@ Note: the three sources measure different things (influenced sales, referred ord
 
 Note: BrightEdge methodology is only described as "AI Catalyst data". These are citations, not sales.
 
+Correction (Dec 24, 2026): the release doesn't state a window for the purchase-ready pair (11.3% vs 3.5%), so don't label it Cyber Monday week. The post (status 2134700355870933149) was deleted on Dec 24 and not reposted.
+
 ## 3. x402 30-day snapshot + MPP directory (scheduled Dec 21, 10:40 AM ET)
 
 | Source | Read at | Figure |
