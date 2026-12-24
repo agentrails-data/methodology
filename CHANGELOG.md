@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | AgentRails reply (18:43 UTC / 1:43 PM ET) to noyesclt: Visa benchmark, about 23% of all runs ended in a purchase that failed the test. https://x.com/AgentRails_/status/2136171031119429851 . Pull note: queries/2026-12-24-agentrails-replies-afternoon.md |
 | 2026-12-24 | AgentRails reply (18:40 UTC / 1:40 PM ET) to Ravisutanjani: CMA ordered Meta to keep rival assistants on WhatsApp five days after opening its case. 1 new follow. https://x.com/AgentRails_/status/2136170124394844274 . Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails reply (18:37 UTC / 1:37 PM ET) to hugomercierooo: Meta's Brazil rates, $0.0625 vs $0.0068 per reply. 1 new follow. https://x.com/AgentRails_/status/2136169517235773767 . Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
 | 2026-12-24 | AgentRails reply (18:35 UTC / 1:35 PM ET) to HorizonPulseAPI: question on repeat wallets, no figures. Pull note: queries/2026-12-24-whatsapp-ai-reply-fees.md |
