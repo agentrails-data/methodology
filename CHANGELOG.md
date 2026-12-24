@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | AgentRails Substack (07:03 UTC / 2:03 AM ET), paid, paywall after a two-paragraph opening: "Nobody agrees how many x402 payments there have been. On Base alone, the gap is about 53M." https://agentrails.substack.com/p/nobody-agrees-how-many-x402-payments . Pull note: queries/2026-12-24-substack-x402-counts.md |
 | 2026-12-24 | AgentRails replies (4, 06:53-06:54 UTC / 1:53-1:54 AM ET): rwitoff (Coinbase outlook says nearly 290M, not 196M), patnir (Monid median paid call $0.001), x402fizzl (about $4,300 a wallet, their figures), MalikKashif1600 (arXiv:2607.12575, 21% fictitious). 10 likes, 8 new follows. Pull notes: queries/2026-12-24-x402-three-counts.md, queries/2026-12-24-monid-agent-spend.md |
 | 2026-12-24 | AgentRails scheduled posts (2) for Dec 24 (X scheduler), with images: 11:34 AM ET, Monid agent spend (median paid call $0.001, media 31% of spend); 1:52 PM ET, FIDO's December target for a v0.1 agent payment spec draft. Pull notes: queries/2026-12-24-monid-agent-spend.md, queries/2026-12-24-fido-agent-spec-timeline.md |
 | 2026-12-24 | AgentRails post (06:50 UTC / 1:50 AM ET, posted directly, with image): three all-time x402 counts, AgentEconomy 216M, x402scan about 250M, Coinbase's outlook citing Artemis nearly 290M. https://x.com/AgentRails_/status/2135991496608452760 . Pull note: queries/2026-12-24-x402-three-counts.md |
