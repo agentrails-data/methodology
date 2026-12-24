@@ -54,3 +54,7 @@ Posted 18:34 UTC / 1:34 PM ET, with image (queries/img/2026-12-24-whatsapp-ai-re
 @hugomercierooo, 18:37 UTC, Brazil rates from the table above: https://x.com/AgentRails_/status/2136169517235773767
 
 > And in Brazil, where you can stay, Meta's rate card has outside assistants paying $0.0625 a reply. Other businesses pay $0.0068.
+
+@Ravisutanjani, 18:40 UTC. CMA case page: opened Dec 9, directions Dec 14, 2026 (five days): https://x.com/AgentRails_/status/2136170124394844274
+
+> The UK moved fast on this. Five days after opening its case, the regulator there ordered Meta to let rival assistants keep running on WhatsApp.
