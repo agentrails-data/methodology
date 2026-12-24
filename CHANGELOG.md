@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | AgentRails replies (2, 21:10 UTC / 4:10 PM ET) to sougat18 and chandrarsrikant: India's MeitY consultation paper, page 14 on legal responsibility and Question 9 on agents that transact. https://x.com/AgentRails_/status/2136207862686961968 , https://x.com/AgentRails_/status/2136207933814026516 . Pull note: queries/2026-12-24-india-ai-agent-liability.md |
+| 2026-12-24 | AgentRails reply (21:08 UTC / 4:08 PM ET) to gaspardlezin: Monid, median paid tool call $0.001, 95% under $0.01. https://x.com/AgentRails_/status/2136207478484594945 . Pull note: queries/2026-12-24-monid-agent-spend.md |
 | 2026-12-24 | AgentRails post (21:02 UTC / 4:02 PM ET, posted directly, with image): India's MeitY consultation paper, Question 9 on responsibility for AI agents that transact; page 14 keeps legal responsibility traceable to whoever grants or exercises authority. Comments open to Jan 31, 2027. https://x.com/AgentRails_/status/2136205883000631520 . Pull note: queries/2026-12-24-india-ai-agent-liability.md |
 | 2026-12-24 | AgentRails scheduled post for Dec 24, 20:20 UTC / 3:20 PM ET (X scheduler), with image: Visa benchmark, about 23% of runs failed and still bought; Visa puts agent actions on the cardholder, Amex plans to cover agent errors. Pull note: queries/2026-12-24-visa-benchmark-who-pays.md |
 | 2026-12-24 | AgentRails reply (18:43 UTC / 1:43 PM ET) to noyesclt: Visa benchmark, about 23% of all runs ended in a purchase that failed the test. https://x.com/AgentRails_/status/2136171031119429851 . Pull note: queries/2026-12-24-agentrails-replies-afternoon.md |
