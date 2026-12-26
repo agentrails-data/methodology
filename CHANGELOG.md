@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-26 | AgentRails Substack (10:01 UTC / 5:01 AM ET), paid, paywall after a two-paragraph opening: "ChatGPT's Wallet Is Down. Gemini Can Spend $1,000 Without Asking." https://agentrails.substack.com/p/chatgpts-wallet-is-down-gemini-can . Pull note: queries/2026-12-26-substack-agents-without-asking.md |
 | 2026-12-26 | AgentRails scheduled post for Dec 26, 15:14 UTC / 10:14 AM ET (X scheduler), with image: Amazon on outside AI agents (Jassy, Q3 call: no meaningful effect on ads), next to the FT report on talks with Meta and OpenAI. Pull note: queries/2026-12-26-amazon-outside-agents.md |
 | 2026-12-26 | AgentRails replies (4, 09:47-09:49 UTC / 4:47-4:49 AM ET): wallstengine (Forter order shares), vsachar and vibebuild (ChatGPT Wallet), sreekanti (Stripe referral fees). 3 new follows. Pull note: queries/2026-12-26-chatgpt-wallet-down.md |
 | 2026-12-26 | AgentRails scheduled post for Dec 26, 23:44 UTC / 6:44 PM ET (X scheduler), with image: what a Shopify store can't see on orders from ChatGPT's dots; refunds don't go back on a spend permission. Pull note: queries/2026-12-26-shopify-dots-orders.md |
