@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-26 | AgentRails scheduled post for Dec 26, 15:14 UTC / 10:14 AM ET (X scheduler), with image: Amazon on outside AI agents (Jassy, Q3 call: no meaningful effect on ads), next to the FT report on talks with Meta and OpenAI. Pull note: queries/2026-12-26-amazon-outside-agents.md |
 | 2026-12-26 | AgentRails replies (4, 09:47-09:49 UTC / 4:47-4:49 AM ET): wallstengine (Forter order shares), vsachar and vibebuild (ChatGPT Wallet), sreekanti (Stripe referral fees). 3 new follows. Pull note: queries/2026-12-26-chatgpt-wallet-down.md |
 | 2026-12-26 | AgentRails scheduled post for Dec 26, 23:44 UTC / 6:44 PM ET (X scheduler), with image: what a Shopify store can't see on orders from ChatGPT's dots; refunds don't go back on a spend permission. Pull note: queries/2026-12-26-shopify-dots-orders.md |
 | 2026-12-26 | AgentRails scheduled post for Dec 26, 20:41 UTC / 3:41 PM ET (X scheduler), with image: which AI agents can buy without asking on every order (Gemini, ChatGPT's dots, Grok Bot, Muse, Claude Duet). Pull note: queries/2026-12-26-agents-buy-without-asking.md |
